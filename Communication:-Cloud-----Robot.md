@@ -3,9 +3,9 @@ I want to enter a command from our web interface and the robot must execute that
 ***
 
 ### [Robot Web Tools](http://robotwebtools.org/tools.html)
-Requirements: rosbridge_server package
-Robot side: Launches a node that opens up a web socket for listening
-Web side: Allows you to publish, subscribe, and perform service calls
+Requirements: rosbridge_server package  
+Robot side: Launches a node that opens up a web socket for listening  
+Web side: Allows you to publish, subscribe, and perform service calls  
 
 Pros:
 * ROS integration
@@ -17,8 +17,8 @@ Cons:
 * Exposed server ip in front end
 
 ### [Celery with RabbitMQ](http://docs.celeryproject.org/en/latest/index.html)
-Web side: Backend integration with Django that puts commands/messages into the queue
-Robot side: Launch a node that consumes from the queue and handles the message according to the specified task 
+Web side: Backend integration with Django that puts commands/messages into the queue  
+Robot side: Launch a node that consumes from the queue and handles the message according to the specified task  
 
 Pros:
 * Well documented, community support
@@ -32,8 +32,8 @@ Cons:
 * Overkill - Don't really need to process that many tasks, concurrency handling, monitoring, scheduling, etc.
 
 ### [Zero MQ](http://zeromq.org)
-Web side: Frontend connect/publish message to socket
-Robot side: Launch a node that opens up a socket to listen for messages
+Web side: Frontend connect/publish message to socket  
+Robot side: Launch a node that opens up a socket to listen for messages  
 
 Pros:
 * Lightweight - Straight forward pub sub
