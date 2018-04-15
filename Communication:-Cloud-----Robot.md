@@ -3,7 +3,7 @@ I want to enter a command from our web interface and the robot must execute that
 ***
 
 ### [Robot Web Tools](http://robotwebtools.org/tools.html)
-Requirements: rosbridge_server package  
+Requirements: [rosbridge_server](http://wiki.ros.org/rosbridge_server) package  
 Robot side: Launches a node that opens up a web socket for listening  
 Web side: Allows you to publish, subscribe, and perform service calls  
 
