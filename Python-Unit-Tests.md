@@ -15,6 +15,7 @@ kitt_cloud <br/>
 ***
 features:
 * Defines our behaviour scenarios
+
 steps:
 * Defines the step implementation for each scenario
 
